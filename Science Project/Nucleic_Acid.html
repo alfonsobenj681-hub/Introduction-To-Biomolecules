@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nucleic Acids</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    .header {
+        padding: 25px;
+        text-align: center;
+        background: white;
+    }
+    .panel_left, .panel_right, .footer_panel {
+        background-color: rgba(45, 160, 255, 0.943);
+        border: 2px solid black;
+    }
+    .panel_left img {
+        height: 100px;
+        width: 100px;
+        border-radius: 100%;
+        border: 5px solid black;
+    }
+    .image1 {
+        float: left;
+        padding: 5px;
+        margin-bottom: 15px;
+        margin-right: 15px;
+    }
+    .image2 {
+        float: right;
+        padding: 5px;
+        margin-right: 15px;
+        margin-left: 15px;
+        margin-bottom: 15px;
+    }
+    .image3 {
+        float: left;
+        padding: 5px;
+        margin: 15px;
+        height: 100px;
+        width: 100px;
+        border-radius: 100%;
+        border: 5px solid black;
+    }
+    .image4 {
+        float: right;
+        padding: 5px;
+        border: 5px solid black;
+        border-radius: 100%;
+        width: 100px;
+        height: 100px;
+        margin: 10px;
+    }
+    .miniquiz {
+        float: left;
+        margin-right: 15px;
+        background-color: rgba(45, 160, 255, 0.943);
+        border: 2px solid black;
+        padding: 20px;
+        max-width: 400px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    button {
+        margin-top: 10px;
+        padding: 8px 12px;
+    }
+    .result {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    .footer_panel {
+        width: 50%;
+        margin-left: 25%;
+    }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <ul class="sidebar">
+            <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#000000"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="index.html">Menu</a></li>
+            <li><a href="Carbohydrates.html">Carbohydrates</a></li>
+            <li><a href="Lipids.html">Lipids</a></li>
+            <li><a href="Proteins.html">Proteins</a></li>
+            <li><a href="Nucleic_Acid.html">Nucleic Acid</a></li>
+        </ul>
+        <ul>
+            <li class="hideOnMobile"><a href="index.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="Carbohydrates.html">Carbohydrates</a></li>
+            <li class="hideOnMobile"><a href="Lipids.html">Lipids</a></li>
+            <li class="hideOnMobile"><a href="Proteins.html">Proteins</a></li>
+            <li class="hideOnMobile"><a href="Nucleic_Acid.html">Nucleic Acid</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#000000"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+    <div>
+      <main class="content">
+        <section class="panel_left">
+          <img class="image1" src="nucleicacid1.png">
+          <h1 style="margin-top: 40px; margin-bottom: 20px;">
+            <a href="https://www.news-medical.net/life-sciences/What-is-Nucleic-Acid.aspx">Nucleic Acids</a>
+        </h1>
+           <p>
+            Nucleic acids are biomolecules that store and transmit genetic information in living organisms. They are made up of smaller units called nucleotides, which consist of a sugar, a phosphate group, and a nitrogenous base. There are two main types of nucleic acids: DNA (deoxyribonucleic acid) and RNA (ribonucleic acid). DNA carries the instructions for building and maintaining an organism. Its structure is a double helix, and the sequence of its nitrogenous bases (adenine, thymine, cytosine, and guanine) determines the genetic code. RNA is usually single-stranded and plays a key role in protein synthesis, helping to read DNA instructions and assemble amino acids into proteins. Nucleic acids are essential for inheritance, cell function, and growth. Without them, cells could not reproduce, and organisms could not pass on genetic traits to their offspring. They are found in all living cells and viruses and are critical for life as we know it.
+            </p> <br>
+            <img class="image2" src="nucleicacid2.png">
+           <p>
+            Nucleic acids store DNA and RNA through their structure and the way nucleotides are linked together. Heres how it works: DNA and RNA are made of nucleotides, which each have a sugar, a phosphate group, and a nitrogenous base. The order of these bases (A, T, C, G in DNA; A, U, C, G in RNA) forms a code that stores genetic information. This sequence is like a biological “instruction manual” that tells the cell how to build proteins and carry out life processes. In DNA, nucleotides are linked into a long chain with a sugar-phosphate backbone, and two chains pair up to form a double helix. The complementary base pairing (A with T, C with G) allows DNA to store information reliably and replicate accurately. In RNA, nucleotides form a single-stranded chain that can fold into different shapes. RNA reads the DNA code and carries it to the cellular machinery that makes proteins. For example, messenger RNA (mRNA) carries the instructions from DNA to ribosomes, where proteins are assembled. So basically: DNA stores the long-term genetic blueprint, and RNA helps read and use that information to make proteins, acting as a messenger and worker in the cell.
+           </p>
+          </section>
+
+        <section class="panel_right">
+            <img class="image3" src="dna.gif">
+            <h1 style="margin-top: 40px; margin-bottom: 20px;">DNA</h1>
+            <p>
+                The main function of DNA (deoxyribonucleic acid) is to store and transmit genetic information that controls the growth, development, and functioning of all living organisms. DNA acts like a biological instruction manual for the cell. Its sequence of nitrogenous bases—adenine (A), thymine (T), cytosine (C), and guanine (G)—encodes the instructions for making proteins, which are essential for nearly all cellular processes. DNA also ensures heredity, meaning it passes genetic traits from parents to offspring. During cell division, DNA replicates so that each new cell receives an exact copy of the genetic information. In this way, DNA preserves the organisms genetic identity across generations. Additionally, DNA controls cell activities by regulating which proteins are made and when, helping the cell respond to its environment and maintain homeostasis. In short, DNA functions as the blueprint of life, guiding protein production, inheritance, and the proper functioning of cells.
+            </p>
+            <img class="image4" src="rna.gif">
+            <h1 style="text-align: right; margin: 15px; margin-top: 40px;">
+                RNA
+            </h1>
+            <p style="text-align: right;">
+                The main function of RNA (ribonucleic acid) is to help use the genetic information stored in DNA to make proteins. While DNA stores the long-term instructions, RNA acts as the messenger and worker that carries out those instructions in the cell.There are different types of RNA, each with a specific role: Messenger RNA (mRNA)Carries the genetic code from DNA in the nucleus to the ribosomes, where proteins are made. Transfer RNA (tRNA) Brings the correct amino acids to the ribosome to build the protein according to the mRNA instructions. Ribosomal RNA (rRNA) Makes up part of the ribosome, the cellular machinery that assembles proteins. In summary, RNA reads, transports, and helps translate DNA instructions into proteins, which are essential for the cells structure, function, and regulation. Without RNA, the DNA instructions would never be turned into usable proteins, so life processes couldnt occur.
+            </p>
+          </section>
+       </main>
+    </div>
+      <footer class="footer_panel">
+      <div class="miniquiz">
+      <h2>Mini Quiz</h2>
+      <p>Which type of nucleic acid carries genetic instructions from DNA to ribosomes to help make proteins?</p>
+      <input type="radio" id="option1" name="quiz" value="Lipids">
+      <label for="option1">Lipids</label><br>
+
+      <input type="radio" id="option2" name="quiz" value="RNA">
+      <label for="option2">RNA</label><br>
+
+      <input type="radio" id="option3" name="quiz" value="Protein">
+      <label for="option3">Protein</label><br>
+
+      <button onclick="checkAnswer()">Submit</button>
+      <div class="result" id="result"></div>
+    </div>
+    <h1 style="text-align: center;">
+        Sources
+    </h1>
+    <ol style="text-align: center;">
+        <a href="https://www.allaboutchemistry.net/nucleic-acid-isc-chemistry-project/">Image 2</a><br>
+        <a href="https://giphy.com/gifs/loop-dna-helix-uHV4veFjX22Pu">GIF 1</a><br>
+        <a href="https://tenor.com/view/animate-the-vax-covid-animate-the-vaccine-project-halo-teamhalo-gif-26088372">GIF 2</a>
+    </ol>
+       </footer>
+    <script>
+        const sidebar = document.querySelector('.sidebar');
+        if (localStorage.getItem('sidebarOpen') === 'true') {
+            sidebar.style.display = 'flex';
+        } else {
+            sidebar.style.display = 'none';
+        }
+        function showSidebar() {
+            sidebar.style.display = 'flex';
+            localStorage.setItem('sidebarOpen', 'true');
+        }
+        function hideSidebar() {
+            sidebar.style.display = 'none';
+            localStorage.setItem('sidebarOpen', 'false');
+        }
+        function checkAnswer() {
+        const options = document.getElementsByName('quiz');
+        let selected = '';
+        for (const option of options) {
+          if (option.checked) {
+          selected = option.value;
+          break;
+         }
+        }
+  
+        const resultDiv = document.getElementById('result');
+        if (!selected) {
+          resultDiv.textContent = "Please select an answer!";
+                resultDiv.style.color = 'red';
+          return;
+             }
+  
+        if (selected === "RNA") {
+          resultDiv.textContent = "Correct!";
+          resultDiv.style.color = 'green';
+        }       else {
+          resultDiv.textContent = "Wrong!";
+          resultDiv.style.color = 'red';
+         }
+        }
+    </script>
+</body>
+</html>

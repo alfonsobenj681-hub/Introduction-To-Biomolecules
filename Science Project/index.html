@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        header{
+            text-align: center;
+            margin-top: 15px;
+        }
+        .panel_left, .footer_panel {
+            background-color: rgba(127, 255, 212, 0.733);
+            border: 2px solid black;
+        }
+        .image1 {
+            border-radius: 10px;
+            float: left;
+            padding: 5px;
+            border: 5px solid black;
+            border-radius: 100%;
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="sidebar">
+            <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#000000"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="index.html">Menu</a></li>
+            <li><a href="Carbohydrates.html">Carbohydrates</a></li>
+            <li><a href="Lipids.html">Lipids</a></li>
+            <li><a href="Proteins.html">Proteins</a></li>
+            <li><a href="Nucleic_Acid.html">Nucleic Acid</a></li>
+        </ul>
+        <ul>
+            <li class="hideOnMobile"><a href="index.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="Carbohydrates.html">Carbohydrates</a></li>
+            <li class="hideOnMobile"><a href="Lipids.html">Lipids</a></li>
+            <li class="hideOnMobile"><a href="Proteins.html">Proteins</a></li>
+            <li class="hideOnMobile"><a href="Nucleic_Acid.html">Nucleic Acid</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#000000"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+    <div>
+        <header>
+            <h1>
+                Introduction To Biomolecules
+            </h1>
+        </header>
+      <main class="content">
+        <section class="panel_left">
+            <img class="image1" src="biomoleculepic.jpg">
+            <h1 style="margin-top: 40px; margin-bottom: 20px;">
+                <a href="https://www.linkedin.com/pulse/biomolecules-p-radhika-me">Biomolecules</a>
+            </h1>
+            <p>
+                Biomolecules are organic molecules that are essential for the structure, function, and regulation of living organisms. They are primarily made of elements such as carbon, hydrogen, oxygen, nitrogen, phosphorus, and sulfur, and they work together to support the processes necessary for life. The four major types of biomolecules are carbohydrates, lipids, proteins, and nucleic acids. Carbohydrates mainly serve as a source of energy for cells, providing the fuel needed for activities such as movement, growth, and cellular metabolism. Lipids are important for long-term energy storage and play a key role in forming cell membranes that protect and regulate what enters and leaves the cell. Proteins are highly versatile biomolecules that perform many functions, including acting as enzymes that speed up chemical reactions, supporting the structure of cells and tissues, and helping transport substances throughout the body. Nucleic acids, such as DNA and RNA, store and transmit genetic information that determines how cells function and how traits are passed from one generation to the next. Together, these biomolecules interact in complex ways to maintain the balance and stability of living systems, allowing organisms to grow, reproduce, respond to their environment, and carry out the many biochemical reactions needed to sustain life.
+            </p> <br>
+            <p>
+                A biomolecule or biological molecule is a loosely used term for molecules present in organisms that are essential to one or more typically biological processes, such as cell division, morphogenesis, or development.Biomolecules include large macromolecules (or polyelectrolytes) such as proteins, carbohydrates, lipids, and nucleic acids, as well as small molecules such as primary metabolites, secondary metabolites and natural products.
+            </p>
+          </section>
+       </main>
+    </div>
+      <footer class="footer_panel">
+        <h1 style="text-align: center;">
+            Reflection
+        </h1>
+        <p>
+            Creating this webpage about biomolecules helped me better understand how important these molecules are to living organisms. Biomolecules such as carbohydrates, lipids, proteins, and nucleic acids each have specific roles that allow cells and the human body to function properly. Carbohydrates provide energy that fuels everyday activities, lipids store energy and help form protective cell membranes, proteins carry out many vital tasks like speeding up chemical reactions and supporting body structures, and nucleic acids store the genetic information that controls how organisms grow and develop. Learning about these biomolecules showed me how interconnected biological systems are, since each type of molecule contributes to maintaining life and supporting the bodys processes. The process of creating the webpage also helped me develop my skills in organizing information and designing a simple but functional website using HTML and CSS. I learned how to structure content, add images, create navigation menus, and arrange panels so the information is easy to read. It was sometimes challenging to make the layout responsive and keep the text and images properly aligned, especially when adjusting the design for different screen sizes. However, solving these problems helped me understand how webpages are built and how small changes in code can affect the overall layout. Overall, creating this webpage allowed me to combine what I learned in biology with basic web development skills, making the project both educational and practical.
+        </p>
+    <script>
+        const sidebar = document.querySelector('.sidebar');
+        if (localStorage.getItem('sidebarOpen') === 'true') {
+            sidebar.style.display = 'flex';
+        } else {
+            sidebar.style.display = 'none';
+        }
+        function showSidebar() {
+            sidebar.style.display = 'flex';
+            localStorage.setItem('sidebarOpen', 'true');
+        }
+        function hideSidebar() {
+            sidebar.style.display = 'none';
+            localStorage.setItem('sidebarOpen', 'false');
+        }
+    </script>
+</body>
+</html>

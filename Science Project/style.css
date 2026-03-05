@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: grid;
+    background-image: url(Futuristic\ biomolecule\ exploration\ scene.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    grid-template-areas: 
+    "navbar navbar"
+    "main main"
+    "footer footer";
+    min-height: 100vh;
+    background-position: center;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+@media(max-width: 800px){
+    body{
+        grid-template-columns: 1fr;
+    }
+}
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.content {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+.panel_left, .panel_right, .footer_panel {
+  border-radius: 10px;
+  box-shadow: 3px 3px 5px rgb(17, 16, 16);
+  padding: 20px;
+}
+.panel_left {
+  flex: 1;
+}
+.panel_right {
+  flex: 1;
+}
+.footer_panel {
+  margin: 20px;
+}
+nav{
+    top: 0;
+    position: sticky;
+    grid-area: navbar;
+    padding: 1%;
+    background-color: rgb(73, 182, 209);
+    box-shadow: 3px 3px 5px rgb(26, 25, 25);
+}
+main{
+    grid-area: main;
+}
+footer{
+    grid-area: footer;
+}
+aside{
+    height: calc(100vh - 79.58px);
+    top: 79.58px;
+    position: sticky;
+    align-self: start;
+    background-color: gray;
+    grid-area: sidebar;
+}
+.navbar{
+    border-bottom: 2px solid black;
+}
+nav ul{
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+nav li{
+    height: 50px;
+}
+nav a{
+    height: 100%;
+    padding: 0 30px;
+    transform: scale(1); 
+    box-shadow: 0 0 0 rgba(0,0,0,0); 
+    transition: transform 0.5s, box-shadow 0.5s; 
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: rgb(0, 0, 0);
+}
+nav a:hover{
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    background-color: #3e79de;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+nav li:first-child{
+    margin-right: auto;
+}
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: rgba(225, 225, 225, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.sidebar li{
+    width: 100%;
+}
+.sidebar a{
+    width: 100%;
+}
+.menu-button{
+    display: none;
+}
+@media(max-width: 800px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+    }
+}
+@media(max-width: 400px){
+    .sidebar{
+        width: 100%;
+    }
+}
